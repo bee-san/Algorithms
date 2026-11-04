@@ -1,5 +1,7 @@
 # Introduction to Data Structures & Algorithms with Leetcode
 
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+
 **You can read this here** [https://beesec.gitbook.io/algorithms/](https://beesec.gitbook.io/algorithms/)
 
 {% embed url="https://beesec.gitbook.io/algorithms/" %}
